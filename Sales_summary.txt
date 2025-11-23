@@ -1,0 +1,6 @@
+Name	Amount
+Ahmed	2000
+Maha	1000
+Reem	5000
+Saad	2900
+Sare	4000
